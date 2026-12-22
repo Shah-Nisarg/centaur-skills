@@ -1,0 +1,9 @@
+{
+  "name": "centaur",
+  "displayName": "Centaur",
+  "version": "0.1.0",
+  "description": "You direct, AI builds. Claude shows its work at the levels where your judgement matters, gets on with the rest, and makes sure the big decisions are conscious ones.",
+  "author": { "name": "Shah-Nisarg", "url": "https://github.com/Shah-Nisarg" },
+  "license": "MIT",
+  "keywords": ["builders", "decisions", "planning", "design", "human in the loop"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "centaur",
+  "owner": { "name": "Shah-Nisarg" },
+  "metadata": { "description": "Skills for builders: you direct, AI builds" },
+  "plugins": [
+    {
+      "name": "centaur",
+      "source": "./",
+      "description": "You direct, AI builds. Claude shows its work at the levels where your judgement matters, gets on with the rest, and makes sure the big decisions are conscious ones."
+    }
+  ]
+}
